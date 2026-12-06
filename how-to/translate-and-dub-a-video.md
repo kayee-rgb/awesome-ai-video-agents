@@ -17,7 +17,7 @@ Your video in another language with your own voice, optionally lip-synced and su
    - Example: <https://s3.varg.ai/how-to/previews/547c697e5104/media-download.mp4>
 4. **[Subtitle Translator](../skills/guide/gemini-srt-translator.md)** (`gemini-srt-translator`, Matheus Castro, live) — Agent-translated SRT/ASS subtitles in resumable batches that keep cue count, timing and ASS styling tags intact.
    - Claude Code: `pip install gemini-srt-translator && gst skill install --target claude`
-5. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+5. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 6. **[ElevenLabs Voice Isolator](../skills/model/elevenlabs-voice-isolator.md)** (`elevenlabs-voice-isolator`, ElevenLabs, live) — Strip background noise and music from dialogue to get clean, isolated speech.

@@ -19,7 +19,7 @@ claude plugin install hyperframes@hyperframes`
 4. **[Herk Edit Kit](../skills/workflow/herk-edit-kit.md)** (`herk-edit-kit`, Nate Herk, live) — Nate Herk's kit to edit talking-head videos, reels and Shorts: silence and flub cuts, storytelling, motion graphics.
    - Claude Code: `git clone https://github.com/nateherkai/herk-edit-kit.git`
    - Example: <https://s3.varg.ai/how-to/previews/bb31cdd5a172/herk-edit-kit.mp4>
-5. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+5. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 

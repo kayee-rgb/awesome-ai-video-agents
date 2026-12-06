@@ -17,7 +17,7 @@ Marketplace listing images, lifestyle shots and packshots from one product photo
    - Claude Code: `git clone https://github.com/buluslan/gpt-image2-ecommerce.git ~/.claude/skills/ecom-image2`
 4. **[AI Product Photography](../skills/workflow/inference-sh-ai-product-photography.md)** (`inference-sh-ai-product-photography`, inference.sh, live) — Generate commercial product shots, lifestyle scenes and mockups with FLUX, Imagen 3, Grok and Seedream.
    - Claude Code: `npx skills add inference-sh/skills --skill ai-product-photography -a claude-code`
-5. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+5. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 

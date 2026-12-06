@@ -26,7 +26,7 @@ A product shot turned into a short promo: orbit, push-in, exploded view or bulle
 6. **[fal UGC](../skills/workflow/fal-ugc.md)** (`fal-ugc`, fal, live) — Script and generate UGC-style creator ads: talking heads, demos, testimonials, unboxings and reactions.
    - Claude Code: `npx skills add fal-ai-community/skills --skill ugc -a claude-code`
    - Example: <https://s3.varg.ai/how-to/previews/414e4a210c1c/fal-ugc.mp4>
-7. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+7. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 

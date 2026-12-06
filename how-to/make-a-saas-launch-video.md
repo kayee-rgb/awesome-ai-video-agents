@@ -26,7 +26,7 @@ claude plugin install hyperframes@hyperframes`
    - Claude Code: `claude plugin marketplace add heygen-com/hyperframes
 claude plugin install hyperframes@hyperframes`
    - Example: <https://s3.varg.ai/how-to/previews/e45347961f24/hyperframes-registry.mp4>
-7. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+7. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 8. **[Kinetic Typography](../skills/effect/iart-kinetic-typography.md)** (`iart-kinetic-typography`, iart.ai, live) — Kinetic type for web and video: line, word or char splits, mask and blur reveals, variable-font motion, frozen-frame QA.

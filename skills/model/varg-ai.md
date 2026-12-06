@@ -1,6 +1,6 @@
 # varg AI
 
-The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
 
 - **Type:** Models & tools · Tooling
 - **Status:** live

@@ -17,7 +17,7 @@ A music video for your song: concept, a consistent lead character, shots cut on 
 4. **[fal Storytelling](../skills/guide/fal-storytelling.md)** (`fal-storytelling`, fal, live) — Plan multi-shot stories: storyboards, shot lists, first-to-last-frame chains and continuity across scenes.
    - Claude Code: `npx skills add fal-ai-community/skills --skill storytelling -a claude-code`
    - Example: <https://s3.varg.ai/how-to/previews/6ed608385efd/fal-storytelling.mp4>
-5. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+5. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 6. **[ElevenLabs Voice Isolator](../skills/model/elevenlabs-voice-isolator.md)** (`elevenlabs-voice-isolator`, ElevenLabs, live) — Strip background noise and music from dialogue to get clean, isolated speech.

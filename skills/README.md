@@ -1,10 +1,10 @@
-# 933 AI video skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw
+# 934 AI video skills for Claude Code, Codex, Cursor, Gemini CLI and OpenClaw
 
 Every card has its install command per agent, its source, license and an example. Click a shelf.
 
 | Shelf | Cards | What it holds |
 |---|---:|---|
-| [Workflows](#workflow) | 200 | End-to-end pipelines: brief in, finished video out. |
+| [Workflows](#workflow) | 201 | End-to-end pipelines: brief in, finished video out. |
 | [Prompts](#prompt) | 86 | Prompt packs for video and image models: camera moves, shot sizes, lighting, characters, hooks. |
 | [Effects](#effect) | 249 | Transitions, captions, titles, device mockups, shaders and every named edit, with the code that makes it. |
 | [Styles](#style) | 25 | Looks, LUTs, fonts and art directions a model or a render can follow. |
@@ -194,6 +194,7 @@ End-to-end pipelines: brief in, finished video out. On varg how to: <https://var
 | Skill | What it does | By | Install |
 |---|---|---|---|
 | [Baoyu Cover Image](workflow/baoyu-cover-image.md) | Article cover images built from five dimensions (type, palette, rendering, text, mood) in 2.35:1, 16:9 or 1:1. | Jim Liu | Claude Code, Codex |
+| [FLUX 3.1 Image skills for Claude Code and AI agents](workflow/flux-3-1-image.md) | Edit one thing and keep every other pixel, 10 references in one scene, layouts in boxes: FLUX 3.1 on varg, measured. | varg | Claude Code, Codex, Cursor, Gemini CLI |
 | [GPT Image 2.6 skills for Claude Code and AI agents](workflow/gpt-image-2-6.md) | Prompt, size and price GPT Image 2.6: Flare vs Sunburst, what the API rejects, recipes for posters and sheets. | varg | Claude Code, Codex, Cursor, Gemini CLI |
 | [Guizang Social Cards: Rednote carousels and WeChat covers](workflow/guizang-social-cards.md) | Builds Xiaohongshu/Rednote carousel sets, Live Photo cards and WeChat 21:9 + 1:1 cover pairs from an article, notes, screenshots or video subtitles. | Guizang (op7418) | Claude Code, Codex |
 | [Higgsfield YouTube Thumbnail](workflow/higgsfield-youtube-thumbnail.md) | Design truthful, high-CTR YouTube thumbnails and vertical covers with up to three consistent faces. | Higgsfield | Claude Code, Codex, Cursor, Gemini CLI |
@@ -1468,7 +1469,7 @@ Model and tool skills: the services that generate, edit, transcribe or render. O
 | [Runway Dev Workflows](model/runway-dev-workflows.md) | Call a Workflow published in the Runway app from your application through the Dev API. | Runway | Claude Code, Codex, Cursor, Gemini CLI |
 | [Runway Model Routers](model/runway-dev-model-routers.md) | Send generation through a saved Runway Model Router config instead of hard-coding one model. | Runway | Claude Code, Codex, Cursor, Gemini CLI |
 | [Runway Recipes](model/runway-dev-recipes.md) | Integrate Runway's prebuilt multi-step image and video Recipes using the live Recipe guide. | Runway | Claude Code, Codex, Cursor, Gemini CLI |
-| [varg AI](model/varg-ai.md) | The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally. | varg | Claude Code, Codex, Cursor, OpenClaw |
+| [varg AI](model/varg-ai.md) | The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video. | varg | Claude Code, Codex, Cursor, OpenClaw |
 
 ## Wanted
 

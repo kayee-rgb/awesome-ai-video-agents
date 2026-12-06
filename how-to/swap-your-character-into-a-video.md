@@ -6,7 +6,7 @@ Your character (or person) performs the exact motion of a trending video: dance,
 
 ## Best skills for this
 
-1. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+1. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 2. **[Runway Studio Skills](../skills/model/runway-studio-skills.md)** (`runway-studio-skills`, Runway, live) — Run Runway's API from Python scripts: text, image and video-to-video, character performance, images, TTS.

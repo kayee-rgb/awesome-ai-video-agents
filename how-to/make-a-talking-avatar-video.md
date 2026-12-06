@@ -20,7 +20,7 @@ A person (from a headshot, or generated) speaks your script to camera with lip-s
 5. **[Turn a script into a two-person podcast video](../skills/workflow/varg-podcast-video.md)** (`varg-podcast-video`, varg, beta) — Two-character podcast or debate clips: one studio set, locked camera angles, MiniMax H3 Max with native audio.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/100daa58d70d/varg-podcast-video.mp4>
-6. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+6. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 7. **[ElevenLabs Dubbing](../skills/model/elevenlabs-dubbing.md)** (`elevenlabs-dubbing`, ElevenLabs, live) — Dub video and audio into other languages while keeping each original speaker's voice.

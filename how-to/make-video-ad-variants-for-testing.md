@@ -21,7 +21,7 @@ Ten or more short video ads from one brief, each with a different hook or format
    - Example: <https://s3.varg.ai/how-to/previews/cb03ab790642/marketingskills-video.mp4>
 5. **[Video Ad Specs](../skills/guide/inference-sh-video-ad-specs.md)** (`inference-sh-video-ad-specs`, inference.sh, live) — Build video ads to each platform's exact specs: TikTok, Instagram, YouTube, Facebook and LinkedIn.
    - Claude Code: `npx skills add inference-sh/skills --skill video-ad-specs -a claude-code`
-6. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+6. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 7. **[HyperFrames](../skills/guide/hyperframes.md)** (`hyperframes`, HeyGen, live) — Turn HTML, CSS and seekable animation into deterministic MP4s: launch films, explainers, captions, title cards.

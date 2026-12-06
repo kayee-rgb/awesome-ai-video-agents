@@ -25,7 +25,7 @@ claude plugin install hyperframes@hyperframes`
    - Example: <https://s3.varg.ai/how-to/previews/b0a4864ee2f0/explainroo.webp>
 6. **[Explainer Video Guide](../skills/guide/inference-sh-explainer-video-guide.md)** (`inference-sh-explainer-video-guide`, inference.sh, live) — Plan explainer videos end to end: script formulas, pacing, scene planning, voiceover and assembly.
    - Claude Code: `npx skills add inference-sh/skills --skill explainer-video-guide -a claude-code`
-7. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+7. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 8. **[Anatomy Isometric Figures](../skills/style/anatomy-isometric.md)** (`anatomy-isometric`, Ryan, live) — Detailed interactive isometric SVG figures that explain a technical idea as a physical object, with optional WebGL.

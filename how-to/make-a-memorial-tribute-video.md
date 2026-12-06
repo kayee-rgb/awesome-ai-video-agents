@@ -13,7 +13,7 @@ A calm tribute for a funeral, a celebration of life or a retirement: restored ph
    - Claude Code: `claude plugin marketplace add heygen-com/hyperframes
 claude plugin install hyperframes@hyperframes`
    - Example: <https://s3.varg.ai/how-to/previews/400daa5dc577/hyperframes.mp4>
-3. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+3. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 4. **[Eachlabs Photo Restoration](../skills/model/eachlabs-photo-restoration.md)** (`eachlabs-photo-restoration`, eachlabs, live) — Repair scratches, tears and fading, restore faces and colorize black-and-white family photos before you animate them.

@@ -13,7 +13,7 @@ claude plugin install hyperframes@hyperframes`
 2. **[Remotion Best Practices](../skills/guide/remotion-best-practices.md)** (`remotion-best-practices`, Remotion, live) — Make videos in React with Remotion: the router that loads the right Remotion skill for each step.
    - Claude Code: `npx skills add remotion-dev/skills --skill remotion-best-practices -a claude-code`
    - Example: <https://s3.varg.ai/how-to/previews/04200edf541b/remotion-best-practices.mp4>
-3. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+3. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 4. **[ElevenLabs Text to Speech](../skills/model/elevenlabs-text-to-speech.md)** (`elevenlabs-text-to-speech`, ElevenLabs, live) — Turn scripts into natural voiceover in 90+ languages with ElevenLabs voices, streaming and stitching.

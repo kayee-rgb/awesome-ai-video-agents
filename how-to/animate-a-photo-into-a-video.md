@@ -6,7 +6,7 @@ A still photo brought to life: a subtle smile, blink, camera move or full scene 
 
 ## Best skills for this
 
-1. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+1. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 2. **[Image to Video](../skills/model/inference-sh-image-to-video.md)** (`inference-sh-image-to-video`, inference.sh, live) — Animate stills into video: pick the right model, then prompt motion and camera moves that hold together.

@@ -9,7 +9,7 @@ Looping exercise demos for a fitness app: one trainer, many exercises, clean bac
 1. **[Consistent Characters](../skills/workflow/varg-consistent-characters.md)** (`varg-consistent-characters`, varg, beta) — Multi-scene ads where the same actors, outfits and location hold in every cut: cards, composites, Kling v3 clips.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/fd12064dae3c/varg-consistent-characters.mp4>
-2. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+2. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 3. **[fal Character Design](../skills/prompt/fal-character-design.md)** (`fal-character-design`, fal, live) — Design original characters that stay consistent: reference and expression sheets, outfits, character-to-video.

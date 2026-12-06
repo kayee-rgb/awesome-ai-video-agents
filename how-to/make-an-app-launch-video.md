@@ -17,7 +17,7 @@ claude plugin install hyperframes@hyperframes`
 4. **[Launch Films From the Product's Real UI With Click Checks](../skills/workflow/launch-film-real-ui-verified.md)** (`launch-film-real-ui-verified`, jammaru, live) — Launch film in Remotion that renders the product's real page or components, with a verify step that checks every click, zoom and frame.
    - Claude Code: `npx skills add jammaru/launch-video-craft`
    - Example: <https://github.com/jammaru/launch-video-craft/raw/main/assets/samples/emdash-preflight-preview.mp4>
-5. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+5. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 6. **[Video Script](../skills/guide/video-script.md)** (`video-script`, varg, live) — Write the video script before anything is made: one promise, beats joined by but/therefore, every line sized to its seconds and checked by a script.

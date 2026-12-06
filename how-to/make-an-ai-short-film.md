@@ -23,7 +23,7 @@ A multi-shot story with consistent characters: script, storyboard, previz, shots
 6. **[fal Cinematography](../skills/prompt/fal-cinematography.md)** (`fal-cinematography`, fal, live) — Direct cinematic stills and video: shot language, camera moves, lenses, lighting, grade and film texture.
    - Claude Code: `npx skills add fal-ai-community/skills --skill cinematography -a claude-code`
    - Example: <https://s3.varg.ai/how-to/previews/825db19fa1b1/fal-cinematography.mp4>
-7. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+7. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 8. **[Awesome Seedance Skills](../skills/prompt/awesome-seedance-skills.md)** (`awesome-seedance-skills`, LearnPrompt, live) — Evidence-led Seedance 2.5/2.0 skills: a production workflow plus genre templates distilled from 934 verified cases.

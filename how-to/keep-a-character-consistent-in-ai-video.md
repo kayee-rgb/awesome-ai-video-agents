@@ -21,7 +21,7 @@ One mascot, trainer or actor that looks identical across many images and clips.
    - Claude Code: `/plugin marketplace add higgsfield-ai/skills
 /plugin install higgsfield@higgsfield`
    - Example: <https://s3.varg.ai/how-to/previews/a512533a981b/higgsfield-soul-id.webp>
-6. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+6. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 7. **[Awesome Seedance Skills](../skills/prompt/awesome-seedance-skills.md)** (`awesome-seedance-skills`, LearnPrompt, live) — Evidence-led Seedance 2.5/2.0 skills: a production workflow plus genre templates distilled from 934 verified cases.

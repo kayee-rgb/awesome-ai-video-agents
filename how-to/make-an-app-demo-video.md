@@ -25,7 +25,7 @@ claude plugin install hyperframes@hyperframes`
 6. **[ASO App Store Screenshots](../skills/workflow/aso-appstore-screenshots.md)** (`aso-appstore-screenshots`, Adam Lyttle, live) — App Store screenshots from your codebase: finds the core benefits, pairs simulator shots, then composes and enhances.
    - Claude Code: `npx skills add adamlyttleapps/claude-skill-aso-appstore-screenshots`
    - Example: <https://s3.varg.ai/how-to/previews/2f0e09f9296a/aso-appstore-screenshots.webp>
-7. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+7. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 

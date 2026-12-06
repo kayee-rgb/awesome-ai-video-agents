@@ -1,6 +1,6 @@
 {
  "site": "https://varg.ai/how-to",
- "generatedAt": "2026-12-05T06:27:36.552Z",
+ "generatedAt": "2026-12-06T11:41:15.471Z",
  "search": {
   "markdown": "https://varg.ai/how-to/api/search?q={query}",
   "json": "https://varg.ai/how-to/api/search.json?q={query}"
@@ -1493,7 +1493,7 @@
     "tsx",
     "official"
    ],
-   "summary": "The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.",
+   "summary": "The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.",
    "publisher": "varg",
    "source": "https://github.com/vargHQ/skills/tree/main/varg-ai",
    "license": "MIT",
@@ -4341,6 +4341,43 @@
    "url": "https://varg.ai/how-to/skills/stickman-video",
    "md": "https://varg.ai/how-to/skills/stickman-video.md",
    "example": "https://s3.varg.ai/files/4325c578-378d-4c43-ae53-3cc3218df1ea/file_6f3002ab335b.mp4"
+  },
+  {
+   "slug": "flux-3-1-image",
+   "name": "FLUX 3.1 Image skills for Claude Code and AI agents",
+   "type": "skill",
+   "status": "live",
+   "shelf": "workflow",
+   "category": "image",
+   "tags": [
+    "flux-3-1",
+    "flux-3-1-image",
+    "image-editing",
+    "multi-reference",
+    "bounding-boxes",
+    "black-forest-labs",
+    "prompting",
+    "image-generation"
+   ],
+   "summary": "Edit one thing and keep every other pixel, 10 references in one scene, layouts in boxes: FLUX 3.1 on varg, measured.",
+   "publisher": "varg",
+   "source": "https://github.com/vargHQ/skills/blob/main/flux-3-1-image/SKILL.md",
+   "license": "MIT",
+   "install": {
+    "claude-code": "claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg",
+    "codex": "npx skills add vargHQ/skills --skill flux-3-1-image -a codex -y",
+    "cursor": "npx skills add vargHQ/skills --skill flux-3-1-image -a cursor -y",
+    "gemini-cli": "npx skills add vargHQ/skills --skill flux-3-1-image -a gemini-cli -y"
+   },
+   "agents": [
+    "claude-code",
+    "codex",
+    "cursor",
+    "gemini-cli"
+   ],
+   "url": "https://varg.ai/how-to/skills/flux-3-1-image",
+   "md": "https://varg.ai/how-to/skills/flux-3-1-image.md",
+   "example": "https://s3.varg.ai/files/194b94d0-58ff-4e8b-91de-4f1959d04013/file_0ca2b22ffab8.mp4"
   },
   {
    "slug": "hyperframes-figma",

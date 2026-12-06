@@ -8,7 +8,7 @@ Swipeable photo slideshows with hook text — the format app founders use for or
 
 1. **[Social Media Carousel](../skills/guide/inference-sh-social-media-carousel.md)** (`inference-sh-social-media-carousel`, inference.sh, live) — Design swipeable carousels for Instagram, LinkedIn and X: slide structure, hooks, text hierarchy.
    - Claude Code: `npx skills add inference-sh/skills --skill social-media-carousel -a claude-code`
-2. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+2. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 3. **[HyperFrames](../skills/guide/hyperframes.md)** (`hyperframes`, HeyGen, live) — Turn HTML, CSS and seekable animation into deterministic MP4s: launch films, explainers, captions, title cards.

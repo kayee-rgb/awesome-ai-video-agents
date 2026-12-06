@@ -26,7 +26,7 @@ Product videos that sell on TikTok, TikTok Shop, Instagram Reels and Meta ads: t
    - Example: <https://s3.varg.ai/files/4325c578-378d-4c43-ae53-3cc3218df1ea/file_cc1fb0a271cb.webp>
 7. **[Turn one winning ad into a creative testing plan](../skills/guide/ad-creative-testing.md)** (`ad-creative-testing`, varg, live) — How many ads to test, what to change, when to judge, kill or scale — concepts Meta sees as different.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
-8. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+8. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 

@@ -6,7 +6,7 @@ Cutaway footage for every mention in a voiceover or interview: generated clips, 
 
 ## Best skills for this
 
-1. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+1. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 2. **[Remotion Create](../skills/guide/remotion-create.md)** (`remotion-create`, Remotion, live) — Scaffold a new Remotion project and lay the video out as clips or scenes before writing any frames.

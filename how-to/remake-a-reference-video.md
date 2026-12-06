@@ -15,7 +15,7 @@ Take a reel or ad you like, break it down shot by shot, and remake the format fo
 3. **[Reference Breakdown](../skills/prompt/craft-reference-breakdown.md)** (`craft-reference-breakdown`, varg, draft) — Turn a frame you have rights to into a shot spec — size, angle, lens, light, palette — plus prompt variants.
    - Not installable on its own yet
    - Example: <https://s3.varg.ai/how-to/previews/6893190ffb88/craft-reference-breakdown.webp>
-4. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+4. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 5. **[Previz to Seedance](../skills/workflow/varg-previz.md)** (`varg-previz`, varg, beta) — Plan multi-shot AI video before paying: story, anchor sheets, a three.js grey-box previz, then a Seedance v2v pack.

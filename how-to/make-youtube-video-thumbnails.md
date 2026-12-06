@@ -12,7 +12,7 @@ High-CTR thumbnails and vertical covers, in a few options to choose from.
    - Example: <https://s3.varg.ai/how-to/previews/ca2be60825df/higgsfield-youtube-thumbnail.webp>
 2. **[YouTube Thumbnail Design](../skills/guide/inference-sh-youtube-thumbnail-design.md)** (`inference-sh-youtube-thumbnail-design`, inference.sh, live) — Design YouTube thumbnails that read on a phone: dimensions, contrast, safe zones, text and faces.
    - Claude Code: `npx skills add inference-sh/skills --skill youtube-thumbnail-design -a claude-code`
-3. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+3. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 4. **[YouTube MCP](../skills/model/youtube-mcp.md)** (`youtube-mcp`, Zubeid Hendricks, live) — YouTube Data API over MCP: search, video and channel stats, transcripts.

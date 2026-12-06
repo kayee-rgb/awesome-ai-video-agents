@@ -23,7 +23,7 @@ A narrated short or long video with no presenter: script, voiceover, visuals, ca
 5. **[Explainroo](../skills/workflow/explainroo.md)** (`explainroo`, Vincent Schmalbach, live) — Narrated explainer MP4s with a local voice (Kokoro), word timing (Whisper) and a canvas renderer; no API key needed.
    - Claude Code: `git clone https://github.com/vincentsch/explainroo.git && cd explainroo && npm install`
    - Example: <https://s3.varg.ai/how-to/previews/b0a4864ee2f0/explainroo.webp>
-6. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, speech and music through one API key, rendered in the cloud or locally.
+6. **[varg AI](../skills/model/varg-ai.md)** (`varg-ai`, varg, live) — The official varg skill: videos, images, voice and music through one API key and curl. A new account's free $2 covers a first 15-second video.
    - Claude Code: `claude plugin marketplace add vargHQ/skills && claude plugin install varg@varg`
    - Example: <https://s3.varg.ai/how-to/previews/7df061df8dcb/varg-ai.mp4>
 7. **[YouTube MCP](../skills/model/youtube-mcp.md)** (`youtube-mcp`, Zubeid Hendricks, live) — YouTube Data API over MCP: search, video and channel stats, transcripts.
